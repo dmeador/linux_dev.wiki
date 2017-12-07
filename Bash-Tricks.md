@@ -17,6 +17,10 @@ $ echo ${variable:0:3}
 abc
 $ echo ${variable:1}
 bcdefg
+$ echo ${variable%b*}
+a
+$ echo ${variable#*b}
+cdefg
 ```
 
 Case examples:
