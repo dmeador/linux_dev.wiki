@@ -105,3 +105,8 @@ RED='\033[0;31m'
 NC='\033[0m' # No Color
 printf "I ${RED}love${NC} Stack Overflow\n"
 ```
+Or use tput:
+`red=`tput setaf 1`
+green=`tput setaf 2`
+reset=`tput sgr0`
+echo "${red}red text ${green}green text${reset}"`
