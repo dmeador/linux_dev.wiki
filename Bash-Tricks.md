@@ -98,14 +98,13 @@ Cyan         0;36     Light Cyan    1;36
 Light Gray   0;37     White         1;37
 ```
 And then use them like this in your script:
-````bash
+```bash
 #    .---------- constant part!
 #    vvvv vvvv-- the code from above
 RED='\033[0;31m'
 NC='\033[0m' # No Color
 printf "I ${RED}love${NC} Stack Overflow\n"
 ```
-
 Or use tput:
 
 ```bash
