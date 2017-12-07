@@ -17,10 +17,15 @@ $ echo ${variable:0:3}
 abc
 $ echo ${variable:1}
 bcdefg
+# variable erase trailing to %b*
 $ echo ${variable%b*}
 a
+# variable erase leading to #*b
 $ echo ${variable#*b}
 cdefg
+# variable length
+$ echo ${#variable}
+7
 ```
 
 Case examples:
