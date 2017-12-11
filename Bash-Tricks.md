@@ -119,7 +119,7 @@ tput setab [1-7] # Set the background colour using ANSI escape
 tput setaf [1-7] # Set the foreground colour using ANSI escape
 `
 Colours are as follows:
-`
+```
 Num  Colour    #define         R G B
 
 0    black     COLOR_BLACK     0,0,0
@@ -130,7 +130,7 @@ Num  Colour    #define         R G B
 5    magenta   COLOR_MAGENTA   1,0,1
 6    cyan      COLOR_CYAN      0,1,1
 7    white     COLOR_WHITE     1,1,1
-`
+```
 There are also non-ANSI versions of the colour setting functions (setb instead of setab, and setf instead of setaf) which use different numbers, not given here.
 
 
