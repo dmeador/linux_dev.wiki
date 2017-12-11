@@ -13,18 +13,18 @@ Variable substring in bash:
 
 ```bash
 $ foo=abcdefg
-$ echo ${variable:0:3}
+$ echo ${foo:0:3}
 abc
-$ echo ${variable:1}
+$ echo ${foo:1}
 bcdefg
 # variable erase trailing to %b*
-$ echo ${variable%b*}
+$ echo ${foo%b*}
 a
 # variable erase leading to #*b
-$ echo ${variable#*b}
+$ echo ${foo#*b}
 cdefg
 # variable length
-$ echo ${#variable}
+$ echo ${#foo}
 7
 ```
 
